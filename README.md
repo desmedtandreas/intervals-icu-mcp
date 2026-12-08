@@ -151,5 +151,4 @@ The server URL is `https://your-host/mcp`. Pass the token in one of two ways:
 ## Notes
 
 - Pinned to MCP SDK v1 (`mcp>=1.10,<2`); v2 renamed FastMCP.
-- Field names were written from the Intervals.icu API docs but not tested against a live account. If a value is missing in Claude's answers, the field name may differ; that's a one-line fix in the field mappings.
 - Your API key is only sent to intervals.icu. Locally it stays in the Claude config file; on a server, in the platform's secrets.
